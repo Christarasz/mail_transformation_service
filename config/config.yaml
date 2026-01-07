@@ -1,0 +1,12 @@
+# Service Configuration
+service:
+  name: email-transformation-service
+  version: "1.0.0"
+  host: 0.0.0.0
+  port: 8002
+
+# Kafka Configuration
+kafka:
+  bootstrap_servers:
+    - localhost:9092
+  topic: transformation_results
